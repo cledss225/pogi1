@@ -1,0 +1,23 @@
+body :hover {
+    background-color: darkgrey;
+}
+
+table {
+    border-collapse: separates;
+    width: 50%;
+    margin: auto;
+    font-family: 'Times New Roman', Arial, sans-serif;
+
+  }
+  th, td {
+    border: 3px solid rgb(3, 3, 3);
+    padding: 5px;
+    text-align:left;
+    border-radius: 12px;
+  }
+  tr{
+    background-color: rgb(132, 219, 219);
+  }
+  body{
+    background-image: url(pogi1.jpg.jpg);
+  }
